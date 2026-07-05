@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+}
+.header{
+    background-color: #FFD369;
+    color: black;
+    height: 150px;
+    display: flex;
+    padding-left: 250px;
+}
+.header ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;  
+    font-size: 15px;       
+}
+.header span{
+    color: #393E46;
+    font-size: 40px;
+}
+.logo{
+    height: 150px;          
+    width: auto;           
+    display: block;
+}
+body{
+    background-color: #393E46;
+}
+ .container-login {
+    display: grid;
+    justify-content: center;
+    padding: 40px 20px;
+  }
+  .card-login {
+    background-color: #FFD369;
+    color: #3c3f4a;
+    width: 420px;
+    padding: 30px;
+    border-radius: 5px;
+  }
+  .card-login h1 {
+    text-align: center;
+    text-decoration: underline;
+    margin-bottom: 25px;
+  }
+  .campos {
+    display: grid;
+    gap: 18px;
+  }
+  .campo label {
+    display: block;
+    font-weight: bold;
+    font-size: 13px;
+    margin-bottom: 6px;
+  }
+  .campo input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 3px;
+    background-color: #e6b955;
+  }
+  .campo input:hover {
+    background-color: #dcae48;
+  }
+  .campo input:focus {
+    outline: none;
+    border: 2px solid #4aa9c9;
+  }
+  .btn-login {
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px;
+    background-color: #e6b955;
+    border: none;
+    border-radius: 3px;
+    font-weight: bold;
+    color: #3c3f4a;
+  }
+  .btn-login:hover {
+    background-color: #dcae48;
+    cursor: pointer;
+  }
+  .sem-conta {
+    display: grid;
+    justify-items: center;
+    gap: 8px;
+    margin-top: 20px;
+  }
+  .sem-conta p {
+    font-size: 11px;
+    font-weight: bold;
+  }
+  .btn-criar-conta {
+    width: 100%;
+    padding: 10px;
+    background-color: #e6b955;
+    border: none;
+    border-radius: 3px;
+    font-weight: bold;
+    color: #3c3f4a;
+  }
+  .btn-criar-conta span{
+    color: #3c3f4a;
+  }
+  .btn-criar-conta:hover {
+    background-color: #dcae48;
+    cursor: pointer;
+  }
+  .faixa {
+    background-color: #FFD369;
+    color: #3c3f4a;
+    text-align: center;
+    font-weight: bold;
+    padding: 10px;
+  }
+footer {
+    background-color: #DB9B00;
+    color: #3c3f4a;
+    margin-top: 20px;
+    padding: 30px 20px;
+  }
+ .rodape {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    text-align: center;
+  }
+  .rodape h3 {
+    margin-bottom: 10px;
+    text-decoration: underline;
+  }
+  .rodape p {
+    margin-bottom: 6px;
+  }
+.rodape h3, p{
+    font-size: 25px;
+}
